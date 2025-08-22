@@ -1,0 +1,137 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Futuristic Holographic Eye Explorer Design System
+All colors MUST be HSL for consistency.
+*/
+
+@layer base {
+  :root {
+    /* Holographic Dark Theme */
+    --background: 220 25% 4%;
+    --foreground: 200 100% 85%;
+
+    /* Glass morphism cards */
+    --card: 220 25% 8%;
+    --card-foreground: 200 100% 90%;
+
+    --popover: 220 25% 6%;
+    --popover-foreground: 200 100% 90%;
+
+    /* Holographic primary (cyan glow) */
+    --primary: 195 100% 50%;
+    --primary-foreground: 220 25% 4%;
+    --primary-glow: 195 100% 65%;
+
+    /* Purple accent */
+    --secondary: 260 100% 60%;
+    --secondary-foreground: 220 25% 4%;
+    --secondary-glow: 260 100% 75%;
+
+    /* Subtle backgrounds */
+    --muted: 220 25% 12%;
+    --muted-foreground: 200 50% 60%;
+
+    /* Green accent for highlights */
+    --accent: 150 100% 45%;
+    --accent-foreground: 220 25% 4%;
+    --accent-glow: 150 100% 60%;
+
+    /* Warning/error */
+    --destructive: 0 100% 50%;
+    --destructive-foreground: 220 25% 4%;
+
+    /* Borders and inputs */
+    --border: 200 50% 25%;
+    --input: 220 25% 12%;
+    --ring: 195 100% 50%;
+
+    /* Holographic gradients */
+    --gradient-holographic: linear-gradient(135deg, hsl(195 100% 50%), hsl(260 100% 60%), hsl(150 100% 45%));
+    --gradient-neon: linear-gradient(90deg, hsl(195 100% 50% / 0.8), hsl(260 100% 60% / 0.8));
+    --gradient-surface: linear-gradient(180deg, hsl(220 25% 8% / 0.9), hsl(220 25% 6% / 0.7));
+
+    /* Shadows and glows */
+    --shadow-neon: 0 0 20px hsl(195 100% 50% / 0.5), 0 0 40px hsl(195 100% 50% / 0.3);
+    --shadow-purple: 0 0 20px hsl(260 100% 60% / 0.4), 0 0 30px hsl(260 100% 60% / 0.2);
+    --shadow-green: 0 0 15px hsl(150 100% 45% / 0.4);
+
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground overflow-x-hidden;
+  }
+}
+
+@layer utilities {
+  /* Holographic Effects */
+  .holographic-glow {
+    box-shadow: var(--shadow-neon);
+  }
+  
+  .purple-glow {
+    box-shadow: var(--shadow-purple);
+  }
+  
+  .green-glow {
+    box-shadow: var(--shadow-green);
+  }
+  
+  .gradient-holographic {
+    background: var(--gradient-holographic);
+  }
+  
+  .gradient-neon {
+    background: var(--gradient-neon);
+  }
+  
+  .gradient-surface {
+    background: var(--gradient-surface);
+  }
+  
+  /* Glass morphism */
+  .glass {
+    backdrop-filter: blur(16px) saturate(180%);
+    background-color: hsl(var(--card) / 0.8);
+    border: 1px solid hsl(var(--border) / 0.3);
+  }
+  
+  /* Particle grid background */
+  .particle-grid {
+    background-image: 
+      radial-gradient(circle at 1px 1px, hsl(var(--primary) / 0.15) 1px, transparent 0);
+    background-size: 20px 20px;
+  }
+  
+  /* Neon border */
+  .neon-border {
+    border: 1px solid hsl(var(--primary));
+    box-shadow: 
+      0 0 5px hsl(var(--primary) / 0.5),
+      inset 0 0 5px hsl(var(--primary) / 0.2);
+  }
+  
+  /* Text glows */
+  .text-neon {
+    color: hsl(var(--primary));
+    text-shadow: 0 0 10px hsl(var(--primary) / 0.5);
+  }
+  
+  .text-purple-glow {
+    color: hsl(var(--secondary));
+    text-shadow: 0 0 10px hsl(var(--secondary) / 0.5);
+  }
+  
+  .text-green-glow {
+    color: hsl(var(--accent));
+    text-shadow: 0 0 8px hsl(var(--accent) / 0.5);
+  }
+}
