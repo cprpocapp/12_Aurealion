@@ -1,24 +1,26 @@
-# Welcome to your Lovable project
+# Welcome to the project
 
 ## Project info
 
-**URL**: https://lovable.dev/projects/be54fdf2-2ff9-4c0f-bf36-db6f612cc80e
+A real-time holographic display system for the human eye.
 
-## How can I edit this code?
+Techstack:
+->Frontend:
+HTML5/CSS3 - User interface development
+Reactjs -  A JavaScript library used for building dynamic and interactive user interfaces.
+Tailwind css - A utility-first CSS framework for creating responsive and visually appealing designs quickly.
+Typescript -  A typed superset of JavaScript that improves code quality, maintainability, and reduces runtime errors.
 
-There are several ways of editing your application.
+->Backend:
+ Python 3.8+ - Real-time processing and gesture recognition
+ JavaScript ES6 - 3D rendering and web interface
+Nodejs -  Backend language that connects helps in communication between the two 
 
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/be54fdf2-2ff9-4c0f-bf36-db6f612cc80e) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+->Framework:
+MediaPipe Hands - Hand landmark detection and tracking
+ Three.js - WebGL-based 3D graphics rendering
+ OpenCV 4.5 - Computer vision and image processing
+WebSockets - Real-time client-server communication
 
 Follow these steps:
 
@@ -36,35 +38,7 @@ npm i
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/be54fdf2-2ff9-4c0f-bf36-db6f612cc80e) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
 
 Yes, you can!
 
